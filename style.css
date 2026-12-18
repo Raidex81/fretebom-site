@@ -12,3 +12,6 @@ h2{font-size:19px;margin:28px 0 6px}
 .lang{border-top:1px solid #e3ebef;margin-top:40px;padding-top:12px}
 a{color:#0b6e40}
 footer{max-width:780px;margin:0 auto;padding:16px 20px;font-size:13px;color:#6a7c89}
+
+.btn{display:inline-block;background:#12a05f;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600}
+.btn:hover{background:#0b6e40}
